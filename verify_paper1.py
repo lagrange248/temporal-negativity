@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Checks for the paper "Unitary evolution maximises temporal negativity at many times".
 
-    python aaron.py            all quick checks, including the exact five-time certificate
-    python aaron.py --growth   also recompute the growth-rate table (a few minutes, 2 GB)
-    python aaron.py --search   also rerun the numerical searches quoted in the last section
+    python verify_paper1.py            all quick checks, including the exact five-time certificate
+    python verify_paper1.py --growth   also recompute the growth-rate table (a few minutes, 2 GB)
+    python verify_paper1.py --search   also rerun the numerical searches quoted in the last section
 
 Labels such as "App. D / Lemma 4.1" name the place in the two-column version and in the version
 with numbered theorems.
